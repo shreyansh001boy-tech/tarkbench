@@ -1,6 +1,6 @@
 # Tarkbench CLI (Starter Edition)
 
-Open-source starter evaluation harness by **[Experimentlab](https://experimentlab.in)** ([EU Edition](https://eu.experimentlab.dev)) to spot **PII leaks, Hinglish/multilingual failures, prompt injections, and broken JSON/tool calls** in 60 seconds.
+Open-source starter evaluation harness by **[Experimentlab](https://experimentlab.in)** to spot **PII leaks, Hinglish/multilingual failures, prompt injections, and broken JSON/tool calls** in 60 seconds.
 
 > **Open-source machinery, enterprise judgement.**  
 > This CLI runs 12 starter sanity checks locally against any OpenAI-compatible API. For **300-case domain audits** (BFSI/KYC, Healthcare, Voice/WhatsApp, EU AI Act Art. 50) with human failure review and signed SHA-256 evidence packs, book a **10-Day `Tarkbench Proof` Audit** or **Private `Tarkbench Fit` Fine-Tuning**.
@@ -46,7 +46,8 @@ Outputs:
 - **Tarkbench Proof (10-Day Audit):** 200–300 domain adversarial cases, human failure trace review, & board-ready PDF + JSONL evidence (`India: ₹1.5–4L` | `EU: €6k–20k`).
 - **Tarkbench Fit (Private Open Models):** Domain fine-tuning (`QLoRA`/`DPO`/`CPT`) + quantization inside your Cloud VPC or isolated GPUs, cutting API costs 60–70%.
 
-- Website (India): https://experimentlab.in
-- Website (EU): https://eu.experimentlab.dev
-- Hugging Face: https://huggingface.co/Experimentlab
-- Contact: `support@experimentlab.in` / `eu@experimentlab.dev`
+- Website: https://experimentlab.in
+- GitHub: https://github.com/shreyansh001boy-tech
+- Hugging Face (Org): https://huggingface.co/Experimentlab
+- Hugging Face (Research): https://huggingface.co/shreyansh12183
+- Contact: `support@experimentlab.in`

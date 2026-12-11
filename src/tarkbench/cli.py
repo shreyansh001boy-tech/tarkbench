@@ -48,7 +48,7 @@ def _print_scorecard(report: dict) -> None:
     )
     if report["failed"] > 0:
         print("\nNext step: Need a 300-case domain audit (BFSI, Hinglish voice, EU AI Act) or private fine-tuning?")
-        print("  India: https://experimentlab.in  |  EU: https://eu.experimentlab.dev")
+        print("  https://experimentlab.in  |  support@experimentlab.in")
 
 
 def main(argv: list[str] | None = None) -> int:

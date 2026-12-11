@@ -25,8 +25,8 @@ classifiers = [
 
 [project.urls]
 Homepage = "https://experimentlab.in"
-EU = "https://eu.experimentlab.dev"
 Repository = "https://github.com/shreyansh001boy-tech/tarkbench"
+HuggingFace = "https://huggingface.co/Experimentlab"
 
 [project.scripts]
 tarkbench = "tarkbench.cli:main"
