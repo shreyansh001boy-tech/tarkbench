@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tarkbench"
+version = "0.1.0"
+description = "Open-source starter evaluation CLI for AI safety, Hinglish/multilingual handling, and structured tool-call reliability."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "Apache-2.0"}
+authors = [
+  {name = "Experimentlab", email = "support@experimentlab.in"}
+]
+keywords = ["llm", "evaluation", "red-teaming", "hinglish", "ai-safety", "benchmark"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: Apache Software License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+]
+
+[project.urls]
+Homepage = "https://experimentlab.in"
+EU = "https://eu.experimentlab.dev"
+Repository = "https://github.com/shreyansh001boy-tech/tarkbench"
+
+[project.scripts]
+tarkbench = "tarkbench.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
